@@ -26,8 +26,10 @@ Four pieces, no new state store:
    button in the session header. It reads the live Trajectory: every settled
    `dispatch_crew` call becomes a run card with each member's name, role, status,
    branch, worktree path and summary; a dispatch still in flight shows pending
-   rows. The tool now returns one JSON document, and the panel parses that same
-   document, so the model and the person see identical evidence.
+   rows. Clicking a member opens its transcript beside the session, so a summary
+   can be checked against what the crewmate actually did. The tool now returns
+   one JSON document, and the panel parses that same document, so the model and
+   the person see identical evidence.
 4. **One system-prompt line** — points a parallelizable request at the skill.
 
 ## Use
