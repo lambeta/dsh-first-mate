@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "First Mate",
+    "description": "Turn the root agent into a first mate: plan the work, hand each independent piece to a crewmate subagent in its own git worktree, then verify and report the outcome.",
+    "detail": "docs/DETAIL.md"
+  }
+}

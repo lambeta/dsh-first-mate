@@ -1,0 +1,42 @@
+<svg width="640" height="300" viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img">
+  <defs>
+    <linearGradient id="lead" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b8cff" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#5b8cff" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="crew" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b93a7" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b93a7" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- one lead, three crewmates in their own worktrees -->
+  <path d="M176 150 C268 150 300 71 384 71" fill="none" stroke="#5b8cff" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+  <path d="M176 150 C268 150 300 150 384 150" fill="none" stroke="#5b8cff" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+  <path d="M176 150 C268 150 300 229 384 229" fill="none" stroke="#5b8cff" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 7"/>
+
+  <rect x="48" y="104" width="128" height="92" rx="18" fill="url(#lead)" stroke="#5b8cff" stroke-opacity="0.75" stroke-width="1.5"/>
+  <circle cx="112" cy="150" r="19" fill="none" stroke="#5b8cff" stroke-opacity="0.9" stroke-width="2"/>
+  <path d="M119 143 L111 153 L105 157 L113 147 Z" fill="#5b8cff" fill-opacity="0.9"/>
+
+  <g stroke="#8b93a7" stroke-opacity="0.55" stroke-width="1.5">
+    <rect x="384" y="42" width="208" height="58" rx="14" fill="url(#crew)"/>
+    <rect x="384" y="121" width="208" height="58" rx="14" fill="url(#crew)"/>
+    <rect x="384" y="200" width="208" height="58" rx="14" fill="url(#crew)"/>
+  </g>
+
+  <g fill="#5b8cff" fill-opacity="0.55">
+    <rect x="404" y="59" width="16" height="16" rx="5"/>
+    <rect x="404" y="138" width="16" height="16" rx="5"/>
+    <rect x="404" y="217" width="16" height="16" rx="5"/>
+  </g>
+
+  <g stroke="#8b93a7" stroke-opacity="0.7" stroke-width="4" stroke-linecap="round">
+    <path d="M436 63 H560"/>
+    <path d="M436 74 H508"/>
+    <path d="M436 142 H560"/>
+    <path d="M436 153 H496"/>
+    <path d="M436 221 H560"/>
+    <path d="M436 232 H520"/>
+  </g>
+</svg>

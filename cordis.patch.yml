@@ -1,0 +1,16 @@
+# dsh-first-mate bundle patch.
+#
+# One Host row: the first-mate plugin owns the `dispatch_crew` tool, the
+# `first-mate` skill and its system-prompt section. Everything it needs
+# (subagents, tools, skills, prompt sections, the working directory) already
+# ships with dsh, so the bundle inserts nothing else.
+- insert:
+    - id: first-mate
+      name: 'dsh-first-mate'
+      config:
+        # The agent preset every crewmate mounts. `standard` is what can
+        # actually write files and run commands, so a crew session that has
+        # neither can still produce code. Set "" to inherit the parent's
+        # preset instead (the old behavior, which left crewmates as powerless
+        # as a read-only parent).
+        memberPreset: standard

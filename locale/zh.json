@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "大副",
+    "description": "把根 Agent 变成大副：先规划，再把互不依赖的任务分给各自的船员子 Agent，每人一个独立 git worktree，最后复核并汇报结果。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
