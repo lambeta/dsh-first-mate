@@ -1,6 +1,6 @@
 {
   "name": "dsh-first-mate",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Turn the root agent into a first mate: plan the work, hand each independent piece to a crewmate subagent in its own git worktree, then verify and report the outcome.",
   "license": "MIT",
   "homepage": "https://github.com/lambeta/dsh-first-mate#readme",
